@@ -1,0 +1,3 @@
+# Term_Project_App is a separate project with its own git repository (nested repo).
+# Ignore it here so its files are not committed twice.
+Term_Project_App/
